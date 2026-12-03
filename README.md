@@ -10,6 +10,7 @@ using HTML and CSS.
 - CSS
 - Git
 - GitHub
+
 ## Author
 [Jimuel Opay]
 
